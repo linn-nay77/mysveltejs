@@ -1,5 +1,11 @@
 # svelte
 
+## 5.49.3
+
+### Patch Changes
+
+- fix: ensure infinite effect loops are cleared after flushing ([#17601](https://github.com/sveltejs/svelte/pull/17601))
+
 ## 5.49.2
 
 ### Patch Changes
